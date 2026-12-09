@@ -2,17 +2,17 @@
 
 ## Overview
 
-This module documents the implementation of a Fine-Grained Password Policy (FGPP) in Active Directory.
+This module documents the Fine-Grained Password Policy (FGPP) scenario in the Active Directory lab.
 
 A Password Settings Object (PSO) was created and assigned to a dedicated security group.
 
-## Policy Configuration
+## Target Policy Configuration
 
 **Policy Name:** `PSO-AzureLab-Users`
 
 **Target Group:** `GG_AzureLab_Users`
 
-| Setting | Value |
+| Setting | Target Value |
 |---|---:|
 | Minimum password length | 12 |
 | Password complexity | Disabled |
@@ -22,9 +22,11 @@ A Password Settings Object (PSO) was created and assigned to a dedicated securit
 | Lockout duration | 5 minutes |
 | Precedence | 10 |
 
-## Implementation
+## Lab Implementation
 
-The policy was created using the Active Directory PowerShell module.
+The PSO was created and assigned using the Active Directory PowerShell module.
+
+The command used during the lab was:
 
 ```powershell
 New-ADFineGrainedPasswordPolicy -Name "PSO-AzureLab-Users" -Precedence 10 -MinPasswordLength 8 -ComplexityEnabled $false -PasswordHistoryCount 3 -MaxPasswordAge "90.00:00:00" -LockoutThreshold 5 -LockoutDuration "00:05:00" -LockoutObservationWindow "00:05:00"
@@ -36,13 +38,14 @@ The policy was assigned to the security group:
 Add-ADFineGrainedPasswordPolicySubject -Identity "PSO-AzureLab-Users" -Subjects "GG_AzureLab_Users"
 ```
 
+**Configuration note:** The table above represents the intended target configuration (12-character minimum). The command shown records the lab execution that was verified (8-character minimum). These values are intentionally distinguished; the 12-character target has not been confirmed as applied in the lab.
+
 ## Validation
 
 - PSO object creation verified.
 - Security group assignment verified.
 - Policy configuration inspected using PowerShell.
-
-Note: Account lockout behavior was not independently tested.
+- Account lockout behavior was not independently tested.
 
 ## Learning Outcomes
 

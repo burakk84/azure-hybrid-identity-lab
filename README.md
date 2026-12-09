@@ -128,7 +128,6 @@ azure-hybrid-identity-lab/
 │   └── GPO-Configuration.md
 ├── HybridIdentity/
 │   └── Entra-Connect-Notes.md
-├── Evidence/
 ├── .gitignore
 ├── LICENSE
 └── README.md

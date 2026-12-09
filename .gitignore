@@ -1,0 +1,21 @@
+
+# Logs
+*.log
+
+# Credentials and secrets
+*.secret
+*.password
+*.key
+*.pem
+
+# Local environment files
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# PowerShell history
+ConsoleHost_history.txt

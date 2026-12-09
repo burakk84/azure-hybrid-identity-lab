@@ -1,0 +1,5 @@
+
+SamAccountName,GivenName,Surname,UserPrincipalName
+lab.user02,Lab,User02,lab.user02@corp.test
+lab.user03,Lab,User03,lab.user03@corp.test
+lab.user04,Lab,User04,lab.user04@corp.test

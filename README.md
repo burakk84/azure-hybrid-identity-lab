@@ -60,6 +60,21 @@ Documentation: [VMware ESXi Infrastructure Lab](Infrastructure/VMware-ESXi-Lab.m
 
 *Note: Public IP addresses, provider-specific details and credentials are intentionally excluded. This is a personal lab, not a production environment.*
 
+## VMware Infrastructure and Centralized Administration
+
+- VMware ESXi 8.0 Update 3 host and virtual machine architecture
+- Isolated lab network and NAT routing
+- Windows Server 2022 domain controller and Windows 11 client
+- PowerShell Remoting and WinRM
+- Remote service and software inventory
+- Centralized hardware and disk inventory exported to CSV
+
+Documentation:
+- [VMware ESXi Infrastructure Lab](Infrastructure/VMware-ESXi-Lab.md)
+- [Active Directory Domain Services Lab](ActiveDirectory/ADDS-Lab-Architecture.md)
+- [PowerShell Remote Administration and Inventory](Infrastructure/PowerShell-Remote-Administration.md)
+- [Group Policy Lab Implementation](GroupPolicy/GPO-Lab-Implementation.md)
+
 ## Implemented Modules
 
 ### 1. Active Directory Management
@@ -70,7 +85,7 @@ Documentation: [VMware ESXi Infrastructure Lab](Infrastructure/VMware-ESXi-Lab.m
 - Windows 11 domain join
 - Fine-Grained Password Policy configuration
 
-Documentation: [Active Directory](ActiveDirectory/FGPP-Configuration.md)
+Documentation: [Active Directory](ActiveDirectory/ADDS-Lab-Architecture.md) | [Fine-Grained Password Policy](ActiveDirectory/FGPP-Configuration.md)
 
 ### 2. Hybrid Identity
 
@@ -101,7 +116,7 @@ Documentation: [Azure RBAC](Azure/RBAC-Configuration.md)
 - Registry-based policy validation
 - Group Policy Results (RSOP) analysis
 
-Documentation: [Group Policy Management](GroupPolicy/GPO-Configuration.md)
+Documentation: [Group Policy Management](GroupPolicy/GPO-Configuration.md) | [Current VMware Lab GPO Implementation](GroupPolicy/GPO-Lab-Implementation.md)
 
 *Note: USB storage policy configuration and registry application were verified. Physical USB device blocking was not independently tested.*
 

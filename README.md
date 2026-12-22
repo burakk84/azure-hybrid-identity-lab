@@ -3,7 +3,7 @@
 **Hands-on Microsoft infrastructure, hybrid identity, cloud access control, and PowerShell automation project.**
 
 ![Status](https://img.shields.io/badge/Status-Ongoing-blue)
-![Platform](https://img.shields.io/badge/Platform-Microsoft%20Azure-0078D4)
+![Platform](https://img.shields.io/badge/Platforms-VMware%20%7C%20Microsoft%20Azure-0078D4)
 ![PowerShell](https://img.shields.io/badge/Automation-PowerShell-5391FE)
 
 ## Project Overview
@@ -37,7 +37,7 @@ flowchart TD
 
 | Component | Technology |
 |---|---|
-| Virtualization | Hyper-V |
+| Virtualization | Hyper-V and VMware ESXi 8 (separate lab environments) |
 | Domain Controller | Windows Server 2022 |
 | Client | Windows 11 Pro |
 | Directory Services | Active Directory Domain Services |
@@ -45,6 +45,20 @@ flowchart TD
 | Synchronization | Microsoft Entra Connect Sync |
 | Cloud Platform | Microsoft Azure |
 | Automation | PowerShell |
+
+## Infrastructure Lab
+
+### VMware ESXi 8 Infrastructure
+
+- VMware ESXi 8.0 Update 3 virtualization host
+- Windows Server 2022 NAT and routing virtual machine
+- Isolated lab network using the `10.10.10.0/24` subnet
+- Active Directory domain controller and Windows 11 client deployment
+- NAT connectivity and client network validation
+
+Documentation: [VMware ESXi Infrastructure Lab](Infrastructure/VMware-ESXi-Lab.md)
+
+*Note: Public IP addresses, provider-specific details and credentials are intentionally excluded. This is a personal lab, not a production environment.*
 
 ## Implemented Modules
 
@@ -118,6 +132,8 @@ Documentation: [FGPP Configuration](ActiveDirectory/FGPP-Configuration.md)
 
 ```text
 azure-hybrid-identity-lab/
+├── Infrastructure/
+│   └── VMware-ESXi-Lab.md
 ├── ActiveDirectory/
 │   ├── Create-ADUsers.ps1
 │   ├── Users-Sample.csv
